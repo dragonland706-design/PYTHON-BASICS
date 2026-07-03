@@ -1,2 +1,2 @@
 Name:- KARAN SINGH
-Assihnment:- PYTHON BASICS
+Assignment:- PYTHON BASICS
